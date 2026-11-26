@@ -1,4 +1,4 @@
-const CACHE_NAME = 'chinese-chess-v20';
+const CACHE_NAME = 'chinese-chess-v21';
 const urlsToCache = [
     './',
     './index.html',
